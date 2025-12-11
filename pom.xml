@@ -4,7 +4,7 @@
 
     <groupId>org.neo4j</groupId>
     <artifactId>store-util</artifactId>
-    <version>3.5.23</version>
+    <version>5.26.3</version>
     <packaging>jar</packaging>
 
     <name>store-util</name>
@@ -81,6 +81,11 @@
         <dependency>
             <groupId>org.neo4j</groupId>
             <artifactId>neo4j-lucene-index</artifactId>
+            <version>${neo4j.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.neo4j</groupId>
+            <artifactId>neo4j-contrib</artifactId>
             <version>${neo4j.version}</version>
         </dependency>
     </dependencies>
